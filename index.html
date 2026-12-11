@@ -1,5 +1,6 @@
 <!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style>
 <title>Pobyt Expert</title>
+<meta name="claude:search" content="Сайт-візитка Pobyt Expert про допомогу з легалізацією в Польщі: послуги, фото клієнтів, відгуки з Google, контакти і форма запису. Помаранчево-білий лендинг з кнопками дзвінка й месенджерів. Внизу дані фірми, регламент і політика конфіденційності (RODO).">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Pobyt Expert — допомога з легалізацією в Польщі: карта побиту часового і сталого, карта резидента, громадянство. Щецин і онлайн. Перша консультація безкоштовна.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +14,9 @@
   --ink:#1d1a17;
   --muted:#6b625a;
   --line:#ecdfd3;
-  --accent:#f47b20;
+  --accent:#ff7f00;
   --accent-ink:#ffffff;
-  --accent-deep:#c95a07;
+  --accent-deep:#c45f00;
   --card:#ffffff;
   --ok:#1f8a4c;
   --display:"Unbounded","Arial Black",system-ui,sans-serif;
@@ -24,10 +25,10 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#16130f;--band:#221b14;--ink:#f6efe8;--muted:#b9ab9d;--line:#3a2f25;
-  --accent:#ff8a33;--accent-ink:#1d1006;--accent-deep:#ffad6b;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}}
+  --accent:#ff8c1a;--accent-ink:#1d1006;--accent-deep:#ffab5c;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#16130f;--band:#221b14;--ink:#f6efe8;--muted:#b9ab9d;--line:#3a2f25;
-  --accent:#ff8a33;--accent-ink:#1d1006;--accent-deep:#ffad6b;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}
+  --accent:#ff8c1a;--accent-ink:#1d1006;--accent-deep:#ffab5c;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -68,6 +69,12 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:co
 .menu a:hover{color:var(--ink)}
 .nav .btn{padding:12px 18px;font-size:.92rem}
 @media (max-width:900px){.menu{display:none}}
+.langs{display:flex;gap:2px;margin-left:auto;padding:3px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:700}
+.langs a{padding:6px 9px;border-radius:999px;text-decoration:none;color:var(--muted);line-height:1}
+.langs a[aria-current]{background:var(--accent);color:var(--accent-ink)}
+.langs a:not([aria-current]):hover{color:var(--ink)}
+.ai-note{font-size:.72rem;color:var(--muted);margin:6px 0 0;max-width:80ch}
+@media (max-width:380px){.langs a{padding:6px 6px}}
 @media (max-width:480px){.nav .btn span{display:none}.nav .btn{padding:12px}}
 
 /* hero */
@@ -215,8 +222,19 @@ textarea{min-height:92px;resize:vertical}
 @media (max-width:440px){.row2{grid-template-columns:1fr}}
 
 footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;color:var(--muted);font-size:.9rem}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:24px;color:var(--muted);font-size:.78rem;line-height:1.5}
 .foot img{height:34px;width:auto}
+.foot-col{display:grid;gap:3px;align-content:start;min-width:0}
+.foot-col p{margin:0}
+.foot-col b{color:var(--ink)}
+.foot-col a{color:var(--muted);text-decoration:none;word-break:break-word}
+.foot-col a:hover{color:var(--ink);text-decoration:underline}
+.foot-bottom{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+@media (max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot-col:first-child{grid-column:1/-1}}
+.consent{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-weight:500;font-size:.88rem;line-height:1.45;cursor:pointer}
+.consent input{width:20px;height:20px;margin:1px 0 0;padding:0;accent-color:var(--accent)}
+.consent a,.rodo-note a,.rev-head .lead a{color:var(--accent-deep)}
+.rodo-note{line-height:1.5}
 
 /* mobile sticky call bar */
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
@@ -252,6 +270,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
       <a href="#pytannia">Питання</a>
       <a href="#kontakty">Контакти</a>
     </nav>
+    <div class="langs" aria-label="Мова сайту"><a href="index.html" lang="uk" aria-current="page">UA</a><a href="ru.html" lang="ru">RU</a><a href="en.html" lang="en">EN</a></div>
     <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg><span>Записатись</span></a>
   </div>
 </header>
@@ -264,7 +283,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
         <h1>Легалізація в Польщі <em>без стресу</em> і зайвих походів в ужонд</h1>
         <p class="lead">Карта побиту часового і сталого, карта резидента, громадянство, Карта поляка. Беремо на себе документи, MOS і подання, а ви спокійно чекаєте на децизію.</p>
         <div class="hero-cta">
-          <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg>Записатись на консультацію</a>
+          <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg>Записатись</a>
           <a class="btn btn-ghost" href="tel:+48886741128"><svg><use href="#i-phone"/></svg>Подзвонити</a>
         </div>
         <p class="phone-line">Телефони: <b>+48 886 741 128</b> · <b>+48 886 530 607</b></p>
@@ -422,7 +441,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
         <div class="head" style="margin:0">
           <span class="eyebrow">Відгуки</span>
           <h2>Що кажуть клієнти</h2>
-          <p class="lead">Відгуки наших клієнтів з Google Карт, перекладені українською. Усі відгуки повністю можна прочитати на нашій сторінці в Google.</p>
+          <p class="lead">Вибрані відгуки наших клієнтів з Google Карт, скорочені й перекладені українською. Усі відгуки повністю можна прочитати на нашій сторінці в Google.</p>
         </div>
         <a class="rating" href="https://www.google.com/maps/place/PobytExpert/@53.441981,14.5492844,17z/data=!4m8!3m7!1s0x47aa09a265f55ebb:0x156be96c20d98f1b!8m2!3d53.441981!4d14.5492844!9m1!1b1" target="_blank" rel="noopener">
           <span class="g">Google</span>
@@ -465,7 +484,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
       <div class="book-info">
         <div class="head" style="margin:0">
           <span class="eyebrow">Запис і контакти</span>
-          <h2>Запишіться на безкоштовну консультацію</h2>
+          <h2>Записатися</h2>
           <p class="lead">Залиште заявку, подзвоніть або напишіть у месенджер. Говоримо українською, російською, польською і англійською. Працюємо як онлайн, так і в офісі.</p>
         </div>
         <ul class="contacts">
@@ -482,7 +501,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
       </div>
 
       <form id="form" novalidate>
-        <h3>Заявка на консультацію</h3>
+        <h3>Заявка на запис</h3>
         <div class="row2">
           <div class="field"><label for="f-name">Ваше ім'я</label><input id="f-name" name="name" autocomplete="given-name" placeholder="Олена" required></div>
           <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+48 ..." required></div>
@@ -493,14 +512,15 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
           </select>
         </div>
         <div class="field"><label for="f-msg">Коротко про ситуацію <span class="fine">(не обов'язково)</span></label><textarea id="f-msg" name="msg" placeholder="Наприклад: працюю за umowa o pracę, карта закінчується в березні"></textarea></div>
+        <label class="consent" for="f-rodo"><input type="checkbox" id="f-rodo" name="rodo" required><span>Погоджуюсь з <a href="polityka-prywatnosci.html" target="_blank" lang="pl">Polityka prywatności</a></span></label>
         <p class="err" id="f-err" hidden>Вкажіть, будь ласка, ім'я і номер телефону.</p>
+        <p class="err" id="f-err2" hidden>Поставте, будь ласка, галочку згоди з Політикою конфіденційності.</p>
         <button class="btn btn-main" type="submit"><svg><use href="#i-cal"/></svg>Записатись</button>
-        <p class="fine">Натискаючи кнопку, ви погоджуєтесь, що ми зв'яжемося з вами щодо консультації.</p>
       </form>
 
       <div class="done" id="done" hidden>
         <h3>Ще один крок</h3>
-        <p>Надішліть цей текст нам у WhatsApp, Telegram або Viber, і ми зв'яжемося з вами, щоб узгодити час консультації.</p>
+        <p>Надішліть цей текст нам у WhatsApp, Telegram або Viber, і ми зв'яжемося з вами, щоб узгодити час.</p>
         <pre id="done-text"></pre>
         <div class="acts">
           <button class="btn btn-ghost" type="button" id="copy">Скопіювати текст</button>
@@ -516,10 +536,27 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
 
 <footer>
   <div class="wrap foot">
-    <img src="img/logo.png" alt="Pobyt Expert" width="102" height="34" class="logo-foot">
-    <span>Допомога з легалізацією в Польщі · Szczecin, Wyzwolenia 70</span>
-    <span>© 2026 Pobyt Expert</span>
+    <div class="foot-col">
+      <img src="img/logo.png" alt="Pobyt Expert" width="102" height="34" class="logo-foot">
+      <p><b>PobytExpert Liliia Bazhan</b><br>al. Wyzwolenia 70/B111, 71-506 Szczecin<br>NIP 8513330830 · REGON 541751894</p>
+    </div>
+    <div class="foot-col">
+      <b>Kontakt</b>
+      <a href="tel:+48886741128">+48 886 741 128</a>
+      <a href="tel:+48886530607">+48 886 530 607</a>
+      <a href="mailto:pobytexpert.pl@gmail.com">pobytexpert.pl@gmail.com</a>
+    </div>
+    <div class="foot-col">
+      <b>Dokumenty</b>
+      <a href="regulamin.html">Regulamin świadczenia usług</a>
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+      <a href="polityka-prywatnosci.html#klauzula-rodo">Klauzula informacyjna RODO</a>
+      <a href="regulamin.html#opinie">Opinie (Omnibus)</a>
+      <a href="polityka-prywatnosci.html#ai">AI Act</a>
+    </div>
   </div>
+  <div class="wrap foot-bottom">© 2026 Pobyt Expert · Допомога з легалізацією в Польщі
+    <p class="ai-note" lang="pl">Przy tworzeniu strony (teksty, tłumaczenia, grafika) korzystano z narzędzi AI; treści sprawdził człowiek. Zdjęcia klientów są prawdziwe. <a href="polityka-prywatnosci.html#ai">AI Act</a></p></div>
 </footer>
 
 <div class="callbar">
@@ -533,7 +570,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
 (function(){
   // gallery
   var g=document.getElementById('gallery');
-  [17,15,16,18,20,19,7,8,9,10,11,12,13,14].forEach(function(i,k){
+  [21,24,23,22,17,15,16,18,20,19,7,8,9,10,11,12,13,14].forEach(function(i,k){
     var n=('0'+i).slice(-2),b=document.createElement('button');
     b.type='button';b.setAttribute('aria-label','Відкрити фото клієнта '+(k+1));
     b.innerHTML='<img src="img/client-'+n+'.jpg" alt="Клієнт Pobyt Expert з отриманою картою побиту" loading="lazy">';
@@ -553,9 +590,12 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var name=f.elements['name'].value.trim(),phone=f.phone.value.trim();
+    var err2=document.getElementById('f-err2');
     if(!name||phone.replace(/\D/g,'').length<7){err.hidden=false;return;}
     err.hidden=true;
-    var t='Добрий день! Хочу записатись на консультацію.\nІм\'я: '+name+'\nТелефон: '+phone+'\nТема: '+f.svc.value+(f.msg.value.trim()?'\nСитуація: '+f.msg.value.trim():'');
+    if(!f.elements['rodo'].checked){err2.hidden=false;return;}
+    err2.hidden=true;
+    var t='Добрий день! Хочу записатись.\nІм\'я: '+name+'\nТелефон: '+phone+'\nТема: '+f.svc.value+(f.msg.value.trim()?'\nСитуація: '+f.msg.value.trim():'');
     document.getElementById('done-text').textContent=t;
     document.getElementById("wa-send").href="https://wa.me/48886741128?text="+encodeURIComponent(t);
     f.hidden=true;done.hidden=false;

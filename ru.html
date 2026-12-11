@@ -1,0 +1,611 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Pobyt Expert</title>
+<meta name="claude:search" content="Сайт-визитка Pobyt Expert о помощи с легализацией в Польше: услуги, фото клиентов, отзывы из Google, контакты и форма записи. Оранжево-белый лендинг с кнопками звонка и мессенджеров. Внизу данные фирмы, регламент и политика конфиденциальности (RODO).">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Pobyt Expert — помощь с легализацией в Польше: карта побыту временного и постоянного, карта резидента, гражданство. Щецин и онлайн. Первая консультация бесплатно.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: split hero (text | client photo with decision stamp), then full-width bands; brand orange used only for actions and stamps */
+:root{
+  --bg:#ffffff;
+  --band:#fff3e8;
+  --ink:#1d1a17;
+  --muted:#6b625a;
+  --line:#ecdfd3;
+  --accent:#ff7f00;
+  --accent-ink:#ffffff;
+  --accent-deep:#c45f00;
+  --card:#ffffff;
+  --ok:#1f8a4c;
+  --display:"Unbounded","Arial Black",system-ui,sans-serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16130f;--band:#221b14;--ink:#f6efe8;--muted:#b9ab9d;--line:#3a2f25;
+  --accent:#ff8c1a;--accent-ink:#1d1006;--accent-deep:#ffab5c;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16130f;--band:#221b14;--ink:#f6efe8;--muted:#b9ab9d;--line:#3a2f25;
+  --accent:#ff8c1a;--accent-ink:#1d1006;--accent-deep:#ffab5c;--card:#1f1a15;--ok:#4cc782;color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(56px,8vw,96px)}
+.band{background:var(--band)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:62ch}
+.head{display:grid;gap:12px;margin-bottom:40px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 1rem/1 var(--body);padding:16px 24px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-main{background:var(--accent);color:var(--accent-ink)}
+.btn-main:hover{background:var(--accent-deep);color:var(--bg)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:44px;width:auto}
+:root[data-theme="dark"] .logo img{filter:invert(1) hue-rotate(180deg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo img{filter:invert(1) hue-rotate(180deg)}}
+.menu{display:flex;gap:26px;font-weight:600;font-size:.95rem}
+.menu a{text-decoration:none;color:var(--muted)}
+.menu a:hover{color:var(--ink)}
+.nav .btn{padding:12px 18px;font-size:.92rem}
+@media (max-width:900px){.menu{display:none}}
+.langs{display:flex;gap:2px;margin-left:auto;padding:3px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:700}
+.langs a{padding:6px 9px;border-radius:999px;text-decoration:none;color:var(--muted);line-height:1}
+.langs a[aria-current]{background:var(--accent);color:var(--accent-ink)}
+.langs a:not([aria-current]):hover{color:var(--ink)}
+.ai-note{font-size:.72rem;color:var(--muted);margin:6px 0 0;max-width:80ch}
+@media (max-width:380px){.langs a{padding:6px 6px}}
+@media (max-width:480px){.nav .btn span{display:none}.nav .btn{padding:12px}}
+
+/* hero */
+.hero{padding-block:clamp(40px,6vw,80px) clamp(56px,8vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center}
+.hero-text{display:grid;gap:22px;min-width:0}
+.badge{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:var(--band);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:700;font-size:.85rem}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--ok);display:block}
+h1{font-size:clamp(2.1rem,5.4vw,3.9rem);font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.phone-line{font-size:.95rem;color:var(--muted)}
+.phone-line b{color:var(--ink);font-variant-numeric:tabular-nums;user-select:all}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;margin:0;list-style:none;font-weight:600;font-size:.95rem}
+.ticks li{display:flex;align-items:center;gap:8px}
+.ticks li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+.hero-photo{position:relative;justify-self:center;width:min(100%,330px);padding-bottom:40px}
+.call{position:relative;border-radius:32px;overflow:hidden;background:#111;box-shadow:0 40px 70px -30px rgba(80,40,0,.55),0 0 0 6px var(--bg),0 0 0 7px var(--line);animation:pop .7s cubic-bezier(.2,1.4,.4,1) .15s both;transform-origin:70% 90%}
+.call img{width:100%;height:auto;aspect-ratio:9/15;object-fit:cover;object-position:50% 30%}
+.call-top{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:#fff;font-weight:700;font-size:.82rem}
+.live{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.7);animation:pulse 1.6s infinite}
+.call-bottom{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:40px 16px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.call-bottom b{display:block;font:700 1.15rem/1.2 var(--display)}
+.call-bottom span{font-size:.85rem;opacity:.85}
+.call-btn{width:54px;height:54px;flex:none;border-radius:50%;background:#2fbf6b;display:grid;place-items:center;color:#fff}
+.call-btn svg{width:24px;height:24px}
+.bubble{position:absolute;left:-26%;bottom:0;max-width:250px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 16px;font-weight:600;font-size:.92rem;line-height:1.4;box-shadow:0 20px 40px -20px rgba(0,0,0,.35);animation:pop .6s cubic-bezier(.2,1.4,.4,1) .9s both;transform-origin:0 100%}
+@keyframes pop{from{transform:translateY(30px) scale(.75)}to{transform:none}}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{width:min(74%,300px);margin-top:12px}
+  .bubble{left:-18%;max-width:220px;font-size:.86rem}
+}
+@media (max-width:420px){.bubble{left:-12%}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:grid;gap:14px;align-content:start;min-width:0}
+.svc .tag{font:700 .72rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.svc li{display:flex;gap:10px;align-items:baseline;font-weight:500}
+.svc li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-2px)}
+.svc .more{margin-top:auto;font-weight:700;color:var(--accent-deep);text-decoration:none;font-size:.95rem}
+.svc .more:hover{text-decoration:underline}
+.svc-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.svc-cta{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.svc-cta .tag{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.svc-cta p{color:color-mix(in srgb,var(--bg) 82%,transparent)}
+.svc-cta .more{color:var(--accent)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;display:grid;gap:10px;align-content:start;padding-top:20px;border-top:2px solid var(--ink);min-width:0}
+.steps li::before{content:counter(s);font:800 2.2rem/1 var(--display);color:var(--accent)}
+.steps p{color:var(--muted);font-size:.97rem}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* why */
+.why{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.why-list{display:grid;gap:0;list-style:none;margin:0;padding:0}
+.why-list li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.why-list li:first-child{border-top:1px solid var(--line)}
+.why-list svg{width:28px;height:28px;color:var(--accent)}
+.why-list b{display:block;font-size:1.02rem}
+.why-list span{color:var(--muted);font-size:.95rem}
+.why-side{display:grid;gap:22px;min-width:0}
+.urzad{margin:0;display:grid;gap:12px}
+.urzad img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 45%;border-radius:var(--radius)}
+.urzad figcaption{color:var(--muted);font-size:.92rem}
+.urzad figcaption b{display:block;color:var(--ink);font-size:.95rem}
+.quote{font:700 clamp(1.3rem,2.6vw,1.8rem)/1.35 var(--display);text-wrap:balance}
+.quote-by{margin-top:14px;color:var(--muted);font-weight:600}
+@media (max-width:860px){.why{grid-template-columns:1fr}}
+
+/* gallery */
+.gallery{columns:4 220px;column-gap:14px}
+.gallery button{all:unset;cursor:zoom-in;display:block;margin-bottom:14px;break-inside:avoid;border-radius:14px;overflow:hidden;position:relative}
+.gallery button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.gallery img{width:100%;height:auto;transition:transform .4s}
+.gallery button:hover img{transform:scale(1.04)}
+.gal-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
+.gal-cta p{color:var(--muted)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(10,8,6,.9);display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lightbox img{max-height:86vh;max-width:min(92vw,700px);border-radius:12px;object-fit:contain}
+.lightbox .x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px));width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#111;font-size:26px;cursor:pointer}
+
+/* reviews */
+.rev-head{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;margin-bottom:36px}
+.rating{display:grid;justify-items:start;gap:4px;padding:22px 26px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);text-decoration:none;min-width:240px}
+.rating:hover{border-color:var(--accent)}
+.rating .g{font-weight:700;font-size:.85rem;color:var(--muted)}
+.rating b{font:800 2.8rem/1 var(--display)}
+.stars{color:#f5a623;letter-spacing:2px;font-size:1.05rem}
+.rating .cnt{font-weight:600;font-size:.9rem;color:var(--muted)}
+.rating .go{margin-top:6px;font-weight:700;color:var(--accent-deep);font-size:.92rem}
+.reviews{columns:3 280px;column-gap:18px}
+.rev{break-inside:avoid;margin:0 0 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:14px}
+.rev blockquote{margin:0;font-size:1rem;line-height:1.6}
+.rev figcaption{display:flex;align-items:center;gap:12px}
+.rev figcaption i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--band);color:var(--accent-deep);display:grid;place-items:center;font:700 1rem var(--display);flex:none}
+.rev figcaption span{display:grid;font-size:.82rem;color:var(--muted)}
+.rev figcaption b{color:var(--ink);font-size:.95rem}
+.hero-rating{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--muted);text-decoration:none}
+.hero-rating b{color:var(--ink)}
+.hero-rating:hover{color:var(--ink)}
+@media (max-width:700px){.rev-head{grid-template-columns:1fr}.rating{min-width:0}}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 22px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 30px 20px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font:700 1.5rem/1 var(--display);color:var(--accent)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:20px;color:var(--muted)}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+.book-info{display:grid;gap:22px;min-width:0}
+.contacts{display:grid;gap:14px;list-style:none;margin:0;padding:0}
+.contacts li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center}
+.contacts .ic{width:44px;height:44px;border-radius:12px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center}
+.contacts .ic svg{width:22px;height:22px;color:var(--accent)}
+.contacts small{display:block;color:var(--muted);font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.contacts b,.contacts a{font-weight:700;word-break:break-word}
+.messengers{display:flex;flex-wrap:wrap;gap:10px}
+.msg{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:.95rem}
+.msg:hover{border-color:var(--accent)}
+.msg svg{width:20px;height:20px}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,34px);display:grid;gap:16px;box-shadow:0 30px 60px -40px rgba(80,40,0,.35)}
+form h3{font-size:1.35rem}
+.field{display:grid;gap:6px}
+label{font-weight:700;font-size:.9rem}
+input,select,textarea{font:500 1rem var(--body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:14px 14px;width:100%}
+textarea{min-height:92px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fine{font-size:.82rem;color:var(--muted)}
+.err{color:#c62828;font-size:.85rem;font-weight:600}
+.done{display:grid;gap:14px}
+.done pre{white-space:pre-wrap;word-break:break-word;background:var(--band);border-radius:12px;padding:14px;margin:0;font:500 .92rem/1.5 var(--body)}
+.done .acts{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:860px){.book{grid-template-columns:1fr}}
+@media (max-width:440px){.row2{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding-block:32px calc(32px + 70px)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:24px;color:var(--muted);font-size:.78rem;line-height:1.5}
+.foot img{height:34px;width:auto}
+.foot-col{display:grid;gap:3px;align-content:start;min-width:0}
+.foot-col p{margin:0}
+.foot-col b{color:var(--ink)}
+.foot-col a{color:var(--muted);text-decoration:none;word-break:break-word}
+.foot-col a:hover{color:var(--ink);text-decoration:underline}
+.foot-bottom{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+@media (max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot-col:first-child{grid-column:1/-1}}
+.consent{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-weight:500;font-size:.88rem;line-height:1.45;cursor:pointer}
+.consent input{width:20px;height:20px;margin:1px 0 0;padding:0;accent-color:var(--accent)}
+.consent a,.rodo-note a,.rev-head .lead a{color:var(--accent-deep)}
+.rodo-note{line-height:1.5}
+
+/* mobile sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.callbar .btn{flex:1;padding:14px 10px}
+@media (max-width:760px){.callbar{display:flex}}
+@media (min-width:761px){footer{padding-block:32px}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#29a9eb"/><path fill="#fff" d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8 1l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.6-.6.2-1z"/></symbol>
+  <symbol id="i-vb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#7360f2"/><path fill="#fff" d="M16.9 14.6c-.4-.3-.9-.6-1.3-.9-.5-.3-.9-.1-1.1.2l-.4.5c-.2.3-.6.2-.6.2-2.6-.7-3.3-3.3-3.3-3.3s0-.4.2-.6l.5-.4c.3-.2.5-.7.2-1.1-.2-.3-.6-.9-.9-1.3-.3-.4-.9-.5-1.3-.2l-.3.2c-1.5 1.2-.3 3.6 1.4 5.4 1.7 1.8 4.1 3.2 5.5 1.7l.3-.3c.3-.4.1-1-.3-1.3z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25d366"/><path fill="#fff" d="M12 5.2a6.8 6.8 0 0 0-5.8 10.3l-.9 3.3 3.4-.9A6.8 6.8 0 1 0 12 5.2zm3.9 9.6c-.2.5-1 .9-1.4 1-.4 0-.8.2-2.6-.5-2.2-.9-3.6-3.1-3.7-3.3-.1-.1-.9-1.2-.9-2.3s.6-1.6.8-1.8c.2-.2.4-.3.6-.3h.4c.1 0 .3 0 .5.4l.7 1.6c0 .1.1.3 0 .4l-.2.4-.3.4c-.1.1-.2.2-.1.5.2.3.7 1.1 1.4 1.7.9.8 1.7 1.1 2 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.5-.1l1.5.7c.2.1.4.2.4.3.1.1.1.5-.1 1z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Pobyt Expert — в начало"><img src="img/logo.png" alt="Pobyt Expert" width="132" height="44"></a>
+    <nav class="menu" aria-label="Разделы">
+      <a href="#posluhy">Услуги</a>
+      <a href="#yak">Как работаем</a>
+      <a href="#kliienty">Клиенты</a>
+      <a href="#vidguky">Отзывы</a>
+      <a href="#pytannia">Вопросы</a>
+      <a href="#kontakty">Контакты</a>
+    </nav>
+    <div class="langs" aria-label="Язык сайта"><a href="index.html" lang="uk">UA</a><a href="ru.html" lang="ru" aria-current="page">RU</a><a href="en.html" lang="en">EN</a></div>
+    <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg><span>Записаться</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="badge"><i></i>Первая консультация бесплатно</span>
+        <h1>Легализация в Польше <em>без стресса</em> и лишних походов в ужонд</h1>
+        <p class="lead">Карта побыту временного и постоянного, карта резидента, гражданство, Карта поляка. Берём на себя документы, MOS и подачу, а вы спокойно ждёте децизию.</p>
+        <div class="hero-cta">
+          <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg>Записаться</a>
+          <a class="btn btn-ghost" href="tel:+48886741128"><svg><use href="#i-phone"/></svg>Позвонить</a>
+        </div>
+        <p class="phone-line">Телефоны: <b>+48 886 741 128</b> · <b>+48 886 530 607</b></p>
+        <a class="hero-rating" href="#vidguky"><span class="stars" aria-hidden="true">★★★★★</span><b>5,0</b> на Google Картах · 10 отзывов</a>
+        <ul class="ticks">
+          <li>Официальный договор</li>
+          <li>Работаем как онлайн, так и в офисе</li>
+          <li>Говорим на украинском, русском, польском, английском</li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <div class="call">
+          <div class="call-top"><span class="live"></span>На связи</div>
+          <img src="img/liliia.jpg" alt="Лилия из Pobyt Expert отвечает на звонок клиента" width="360" height="640">
+          <div class="call-bottom">
+            <div><b>Лилия</b><span>Pobyt Expert</span></div>
+            <a class="call-btn" href="tel:+48886741128" aria-label="Позвонить"><svg><use href="#i-phone"/></svg></a>
+          </div>
+        </div>
+        <div class="bubble">Добрый день! Расскажите о вашей ситуации, и я подскажу, с чего начать.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="posluhy">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Услуги</span>
+        <h2>С чем мы помогаем</h2>
+        <p class="lead">Ведём дело от первой консультации до момента, когда вы забираете карту. Цену называем на консультации, когда понимаем вашу ситуацию.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="tag">Karta pobytu czasowego</span>
+          <h3>Побыт временный</h3>
+          <ul>
+            <li>По работе</li>
+            <li>Воссоединение с семьёй</li>
+            <li>Через spółkę</li>
+            <li>Через JDG (jednoosobowa działalność gospodarcza)</li>
+            <li>Учёба</li>
+            <li>Karta CUKR</li>
+          </ul>
+          <a class="more" href="#zapys" data-svc="Побыт временный">Записаться →</a>
+        </article>
+        <article class="svc">
+          <span class="tag">Karta pobytu stałego · Rezydent UE</span>
+          <h3>Побыт постоянный и карта резидента</h3>
+          <ul>
+            <li>Ребёнок, рождённый в Польше</li>
+            <li>По польским корням</li>
+            <li>Брак с гражданином Польши</li>
+            <li>Карта поляка</li>
+            <li>Карта резидента (долгосрочный резидент ЕС)</li>
+          </ul>
+          <a class="more" href="#zapys" data-svc="Побыт постоянный и карта резидента">Записаться →</a>
+        </article>
+        <article class="svc">
+          <span class="tag">Obywatelstwo polskie</span>
+          <h3>Гражданство</h3>
+          <ul>
+            <li>Uznanie (признание)</li>
+            <li>Nadanie (предоставление)</li>
+            <li>Полное сопровождение до получения децизии</li>
+          </ul>
+          <a class="more" href="#zapys" data-svc="Гражданство">Записаться →</a>
+        </article>
+        <article class="svc">
+          <span class="tag">Dokumenty</span>
+          <h3>Документы</h3>
+          <ul>
+            <li>Дубликаты документов из Украины, с апостилем или без</li>
+            <li>Свидетельство о рождении</li>
+            <li>Свидетельство о браке</li>
+            <li>Свидетельство о расторжении брака</li>
+            <li>Регистрация брака</li>
+          </ul>
+          <a class="more" href="#zapys" data-svc="Документы">Записаться →</a>
+        </article>
+        <article class="svc">
+          <span class="tag">Inne usługi</span>
+          <h3>Другие услуги</h3>
+          <ul>
+            <li>Помощь с получением PESEL</li>
+            <li>Помогаем создать Profil Zaufany</li>
+            <li>Регистрация ребёнка после рождения</li>
+            <li>Регистрация и переоформление авто</li>
+            <li>Обмен водительских прав</li>
+          </ul>
+          <a class="more" href="#zapys" data-svc="Другие услуги">Записаться →</a>
+        </article>
+        <article class="svc svc-cta">
+          <span class="tag">Не нашли свою ситуацию?</span>
+          <h3>Напишите нам</h3>
+          <p>Помогаем и в сложных, нетипичных делах: после отказа, со срочными сроками, с нестандартными основаниями.</p>
+          <a class="more" href="#zapys" data-svc="Ещё не знаю, нужен совет">Получить бесплатный совет →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="yak">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Как работаем</span>
+        <h2>Четыре шага к карте</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Консультация</h3><p>Бесплатно разбираем вашу ситуацию и подбираем основание для побыту.</p></li>
+        <li><h3>Договор и документы</h3><p>Подписываем договор. Даём точный список документов и проверяем каждый.</p></li>
+        <li><h3>Подача и сопровождение</h3><p>Заполняем заявку в MOS, подаём дело и отвечаем на письма из ужонда.</p></li>
+        <li><h3>Децизия и карта</h3><p>Получаете положительную децизию и забираете карту. Вы знаете, что происходит на каждом этапе.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap why">
+      <div class="why-side">
+        <figure class="urzad">
+          <img src="img/urzad-2.jpg" alt="Западнопоморский воеводский ужонд в Щецине" width="563" height="1000" loading="lazy">
+          <figcaption><b>Zachodniopomorski Urząd Wojewódzki</b>Западнопоморский воеводский ужонд в Щецине, где наши клиенты получают свои карты.</figcaption>
+        </figure>
+        <p class="quote">«Мы берём на себя бюрократию, чтобы вы могли спокойно жить в Польше.»</p>
+        <p class="quote-by">Команда Pobyt Expert</p>
+      </div>
+      <ul class="why-list">
+        <li><svg><use href="#i-doc"/></svg><div><b>Работаем официально</b><span>Подписываем договор на каждое дело.</span></div></li>
+        <li><svg><use href="#i-bulb"/></svg><div><b>Опыт в сложных делах</b><span>Отказы, нетипичные основания, срочные ситуации.</span></div></li>
+        <li><svg><use href="#i-eye"/></svg><div><b>Прозрачное сопровождение</b><span>Вы всегда знаете, что, когда и почему происходит.</span></div></li>
+        <li><svg><use href="#i-globe"/></svg><div><b>Работаем как онлайн, так и в офисе</b><span>Приходите в офис в Щецине или получите консультацию онлайн из любого города.</span></div></li>
+        <li><svg><use href="#i-chat"/></svg><div><b>Украинский, русский, польский, английский</b><span>Консультируем на удобном для вас языке и объясняем просто, без юридических сложностей.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kliienty">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Наши клиенты</span>
+        <h2>Они уже получили свои карты</h2>
+        <p class="lead">Эти фото клиенты сделали в день, когда забрали карту побыту. Больше историй в нашем Instagram.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <div class="gal-cta">
+        <a class="btn btn-ghost" href="https://www.instagram.com/pobytexpert_liliia/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@pobytexpert_liliia</a>
+        <p>Отзывы, ответы на вопросы и полезные советы каждый день.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="vidguky">
+    <div class="wrap">
+      <div class="rev-head">
+        <div class="head" style="margin:0">
+          <span class="eyebrow">Отзывы</span>
+          <h2>Что говорят клиенты</h2>
+          <p class="lead">Избранные отзывы наших клиентов из Google Карт, сокращённые и переведённые на русский. Все отзывы полностью можно прочитать на нашей странице в Google.</p>
+        </div>
+        <a class="rating" href="https://www.google.com/maps/place/PobytExpert/@53.441981,14.5492844,17z/data=!4m8!3m7!1s0x47aa09a265f55ebb:0x156be96c20d98f1b!8m2!3d53.441981!4d14.5492844!9m1!1b1" target="_blank" rel="noopener">
+          <span class="g">Google</span>
+          <b>5,0</b>
+          <span class="stars" aria-label="5 из 5 звёзд">★★★★★</span>
+          <span class="cnt">10 отзывов · все на 5 звёзд</span>
+          <span class="go">Читать все в Google →</span>
+        </a>
+      </div>
+      <div class="reviews">
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>С Лилией мы прошли путь к нашей первой карте побыту, потом успешно получили вторую, а теперь уверенно продолжаем сотрудничество вплоть до польского гражданства! Она всегда на связи, отвечает на все вопросы и объясняет каждый шаг.</blockquote><figcaption><i>А</i><span><b>Анастасия М.</b>Google Карты</span></figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>Живу в другом городе, поэтому мы работали дистанционно, и это не было никакой проблемой! Лилия вела моё дело от А до Я, мне осталось только забрать готовую карту. Лучшая из лучших!</blockquote><figcaption><i>Р</i><span><b>Регина А.</b>Google Карты</span></figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>Обращаемся к Лилии уже не впервые, и, как всегда, всё на высшем уровне. Документы подготовлены безупречно, каждый этап прошёл понятно и без лишнего стресса. Через 9 месяцев карта побыту была у нас в руках!</blockquote><figcaption><i>Ю</i><span><b>Юлия С.</b>Google Карты</span></figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>Помогла мне пройти этот сложный путь. Всё понятно, профессионально, без лишней суеты и стресса. Рекомендую Лилию каждому, кто хочет спокойно оформить документы!</blockquote><figcaption><i>М</i><span><b>Марина Б.</b>Google Карты</span></figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>Именно благодаря ей мы с сыном получили положительные решения по нашим делам. Смело и с уверенностью рекомендую Лилию для легализации в Польше.</blockquote><figcaption><i>Д</i><span><b>Диана Х.</b>Google Карты</span></figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>Большое спасибо за профессионализм, ответственность и помощь с разрешением на побыт! Всё сделано качественно, прозрачно и тщательно. Рекомендую от всего сердца!</blockquote><figcaption><i>Н</i><span><b>Наталия У.</b>Google Карты</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="pytannia">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Вопросы</span>
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq">
+        <details open><summary>Консультация действительно бесплатная?</summary><p>Да. На первой консультации мы разбираем вашу ситуацию, объясняем, на каком основании можно подаваться, и называем стоимость. Ни к чему не обязывает.</p></details>
+        <details><summary>Я живу не в Щецине. Вы сможете помочь?</summary><p>Да, работаем онлайн. Консультацию можно провести по телефону или в мессенджере, документы согласуем дистанционно.</p></details>
+        <details><summary>Что взять на консультацию?</summary><p>Достаточно рассказать о своей ситуации. Если под рукой есть паспорт, договор с работы или прежние решения из ужонда, покажите их, так мы посоветуем точнее.</p></details>
+        <details><summary>Сколько ждать децизию?</summary><p>Сроки зависят от воеводства и типа дела. На консультации скажем, на что реально рассчитывать именно в вашем случае.</p></details>
+        <details><summary>Мне отказали. Можно что-то сделать?</summary><p>Часто да. Разберём причину отказа и подскажем, стоит ли обжаловать решение или лучше подаваться заново на другом основании.</p></details>
+        <details><summary>Вы подписываете договор?</summary><p>Да, мы работаем официально и подписываем договор на каждое дело.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakty">
+    <div class="wrap book" id="zapys">
+      <div class="book-info">
+        <div class="head" style="margin:0">
+          <span class="eyebrow">Запись и контакты</span>
+          <h2>Записаться</h2>
+          <p class="lead">Оставьте заявку, позвоните или напишите в мессенджер. Говорим на украинском, русском, польском и английском. Работаем как онлайн, так и в офисе.</p>
+        </div>
+        <ul class="contacts">
+          <li><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>Телефоны</small><a href="tel:+48886741128">+48 886 741 128</a> <span class="fine">· WhatsApp, Viber, Telegram</span><br><a href="tel:+48886530607">+48 886 530 607</a></div></li>
+          <li><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:pobytexpert.pl@gmail.com">pobytexpert.pl@gmail.com</a></div></li>
+          <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>Офис</small><a href="https://www.google.com/maps/place/PobytExpert/@53.441981,14.5492844,17z/data=!4m6!3m5!1s0x47aa09a265f55ebb:0x156be96c20d98f1b!8m2!3d53.441981!4d14.5492844" target="_blank" rel="noopener">Wyzwolenia 70, lok. B111, 71-506 Szczecin</a><br><span class="fine">Silver Office</span></div></li>
+        </ul>
+        <div class="messengers">
+          <a class="msg" href="https://wa.me/48886741128" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="msg" href="https://t.me/+48886741128" target="_blank" rel="noopener"><svg><use href="#i-tg"/></svg>Telegram</a>
+          <a class="msg" href="viber://chat?number=%2B48886741128"><svg><use href="#i-vb"/></svg>Viber</a>
+          <a class="msg" href="https://www.instagram.com/pobytexpert_liliia/" target="_blank" rel="noopener"><svg style="color:var(--accent)"><use href="#i-ig"/></svg>Instagram</a>
+        </div>
+      </div>
+
+      <form id="form" novalidate>
+        <h3>Заявка на запись</h3>
+        <div class="row2">
+          <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" autocomplete="given-name" placeholder="Елена" required></div>
+          <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+48 ..." required></div>
+        </div>
+        <div class="field"><label for="f-svc">Что вас интересует</label>
+          <select id="f-svc" name="svc">
+            <option>Побыт временный</option><option>Побыт постоянный и карта резидента</option><option>Гражданство</option><option>Документы</option><option>Другие услуги</option><option>Ещё не знаю, нужен совет</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Коротко о ситуации <span class="fine">(не обязательно)</span></label><textarea id="f-msg" name="msg" placeholder="Например: работаю по umowa o pracę, карта заканчивается в марте"></textarea></div>
+        <label class="consent" for="f-rodo"><input type="checkbox" id="f-rodo" name="rodo" required><span>Согласен(-на) с <a href="polityka-prywatnosci.html" target="_blank" lang="pl">Polityka prywatności</a></span></label>
+        <p class="err" id="f-err" hidden>Укажите, пожалуйста, имя и номер телефона.</p>
+        <p class="err" id="f-err2" hidden>Поставьте, пожалуйста, галочку согласия с Политикой конфиденциальности.</p>
+        <button class="btn btn-main" type="submit"><svg><use href="#i-cal"/></svg>Записаться</button>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <h3>Ещё один шаг</h3>
+        <p>Отправьте этот текст нам в WhatsApp, Telegram или Viber, и мы свяжемся с вами, чтобы согласовать время.</p>
+        <pre id="done-text"></pre>
+        <div class="acts">
+          <button class="btn btn-ghost" type="button" id="copy">Скопировать текст</button>
+          <a class="msg" id="wa-send" href="https://wa.me/48886741128" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="msg" href="https://t.me/+48886741128" target="_blank" rel="noopener"><svg><use href="#i-tg"/></svg>Telegram</a>
+          <a class="msg" href="viber://chat?number=%2B48886741128"><svg><use href="#i-vb"/></svg>Viber</a>
+        </div>
+        <p class="fine">Или просто позвоните: <b style="user-select:all">+48 886 741 128</b> или <b style="user-select:all">+48 886 530 607</b></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-col">
+      <img src="img/logo.png" alt="Pobyt Expert" width="102" height="34" class="logo-foot">
+      <p><b>PobytExpert Liliia Bazhan</b><br>al. Wyzwolenia 70/B111, 71-506 Szczecin<br>NIP 8513330830 · REGON 541751894</p>
+    </div>
+    <div class="foot-col">
+      <b>Kontakt</b>
+      <a href="tel:+48886741128">+48 886 741 128</a>
+      <a href="tel:+48886530607">+48 886 530 607</a>
+      <a href="mailto:pobytexpert.pl@gmail.com">pobytexpert.pl@gmail.com</a>
+    </div>
+    <div class="foot-col">
+      <b>Dokumenty</b>
+      <a href="regulamin.html">Regulamin świadczenia usług</a>
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+      <a href="polityka-prywatnosci.html#klauzula-rodo">Klauzula informacyjna RODO</a>
+      <a href="regulamin.html#opinie">Opinie (Omnibus)</a>
+      <a href="polityka-prywatnosci.html#ai">AI Act</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">© 2026 Pobyt Expert · Помощь с легализацией в Польше
+    <p class="ai-note" lang="pl">Przy tworzeniu strony (teksty, tłumaczenia, grafika) korzystano z narzędzi AI; treści sprawdził człowiek. Zdjęcia klientów są prawdziwe. <a href="polityka-prywatnosci.html#ai">AI Act</a></p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-ghost" href="tel:+48886741128"><svg><use href="#i-phone"/></svg>Позвонить</a>
+  <a class="btn btn-main" href="#zapys"><svg><use href="#i-cal"/></svg>Записаться</a>
+</div>
+
+<div class="lightbox" id="lb" hidden><button class="x" id="lb-x" aria-label="Закрыть">×</button><img id="lb-img" alt=""></div>
+
+<script>
+(function(){
+  // gallery
+  var g=document.getElementById('gallery');
+  [21,24,23,22,17,15,16,18,20,19,7,8,9,10,11,12,13,14].forEach(function(i,k){
+    var n=('0'+i).slice(-2),b=document.createElement('button');
+    b.type='button';b.setAttribute('aria-label','Открыть фото клиента '+(k+1));
+    b.innerHTML='<img src="img/client-'+n+'.jpg" alt="Клиент Pobyt Expert с полученной картой побыту" loading="lazy">';
+    g.appendChild(b);
+  });
+  var lb=document.getElementById('lb'),li=document.getElementById('lb-img');
+  g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;li.src=b.querySelector('img').src;lb.hidden=false;document.getElementById('lb-x').focus();});
+  function close(){lb.hidden=true;}
+  lb.addEventListener('click',function(e){if(e.target!==li)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+
+  // service links preselect
+  document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-svc').value=a.dataset.svc;});});
+
+  // form
+  var f=document.getElementById('form'),done=document.getElementById('done'),err=document.getElementById('f-err');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=f.elements['name'].value.trim(),phone=f.phone.value.trim();
+    var err2=document.getElementById('f-err2');
+    if(!name||phone.replace(/\D/g,'').length<7){err.hidden=false;return;}
+    err.hidden=true;
+    if(!f.elements['rodo'].checked){err2.hidden=false;return;}
+    err2.hidden=true;
+    var t='Добрый день! Хочу записаться.\nИмя: '+name+'\nТелефон: '+phone+'\nТема: '+f.svc.value+(f.msg.value.trim()?'\nСитуация: '+f.msg.value.trim():'');
+    document.getElementById('done-text').textContent=t;
+    document.getElementById("wa-send").href="https://wa.me/48886741128?text="+encodeURIComponent(t);
+    f.hidden=true;done.hidden=false;
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    var btn=this,t=document.getElementById('done-text');
+    function sel(){var r=document.createRange();r.selectNodeContents(t);var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Текст выделен, скопируйте его';}
+    try{navigator.clipboard.writeText(t.textContent).then(function(){btn.textContent='Скопировано ✓';},sel);}catch(x){sel();}
+  });
+})();
+</script>
+
+</html>
